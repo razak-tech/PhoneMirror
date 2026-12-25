@@ -92,5 +92,7 @@ PhoneMirror uses [scrcpy](https://github.com/Genymobile/scrcpy) and [Android Deb
 ## Support PhoneMirror
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/razak.dj"><strong>Buy me a coffee</strong></a>
+  <a href="https://www.buymeacoffee.com/razak.dj" aria-label="Buy me a coffee">
+    <img src="docs/buy-me-a-coffee.png" width="220" alt="Buy me a coffee">
+  </a>
 </p>
